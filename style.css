@@ -1,0 +1,369 @@
+* {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+}
+
+/* Navbar */
+.navbar {
+    height: 60px;
+    background-color: #0F1111;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.nav-logo {
+    height: 50px;
+    width: 100px;
+}
+
+.logo {
+    background-image: url("amazon_logo.png");
+    background-size: cover;
+    height: 50px;
+    width: 100%;
+}
+
+.border {
+    border: 1.5px solid transparent;
+}
+
+.border:hover {
+    border: 1.5px solid white;
+}
+
+/* Address */
+.add-first {
+    color: #cccccc;
+    font-size: 0.85rem;
+    margin-left: 25px;
+}
+
+.add-sec {
+    color: white;
+    font-size: 1rem;
+}
+
+.add-icon {
+    display: flex;
+    align-items: center;
+    padding: 7px;
+}
+
+/* Search Bar */
+.nav-search{
+    display: flex;
+    justify-content: space-evenly;
+    margin-left: 25px;
+    background-color: rgb(238, 208, 72);
+    height: 40px;
+    width: 620px;
+    border-radius: 4px;
+}
+
+.search-select{
+    background-color: #f3f3f3;
+    width: 50px;
+    text-align: center;
+    border: none;
+}
+
+.search-input{
+    width: 100%;
+    font-size: 1rem;
+    border: none;
+}
+
+.search-icon{
+    width: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+}
+
+
+/* Sign-in / Cart */
+span {
+    font-size: 0.7rem;
+}
+
+.nav-second {
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+.nav-cart i {
+    font-size: 30px;
+}
+
+/* Panel */
+.panel {
+    height: 40px;
+    background-color: #222f3d;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.panel-opt p {
+    display: inline;
+    margin-left: 15px;
+}
+
+.panel-opt {
+    width: 70%;
+    font-size: 0.85rem;
+}
+
+.panel-deals {
+    font-size: 0.89rem;
+}
+
+/* Hero Section */
+.hero-section {
+    background-image: url("hero_image.jpg");
+    background-size: cover;
+    height: 380px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+}
+
+.hero-msg {
+    background-color: white;
+    width: 80%;
+    height: 40px;
+    margin-bottom: 20px;
+    font-size: 0.85rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-msg a {
+    color: #007185;
+}
+
+/* Shop Section */
+.shop-section {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    background-color: #e2e7e6;
+}
+
+.box {
+    height: 400px;
+    width: 23%;
+    background-color: white;
+    padding: 20px 0;
+    margin-top: 1rem;
+}
+
+.box-img {
+    height: 300px;
+    background-size: cover;
+    margin: 1rem 0;
+}
+
+.box-content {
+    margin: 0 1rem;
+}
+
+.box-content p {
+    color: #007185;
+}
+
+/* Footer */
+footer {
+    margin-top: 15px;
+}
+
+.foot-panel1 {
+    background-color: #37475a;
+    color: white;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.foot-panel2 {
+    background-color: #222f3d;
+    color: white;
+    display: flex;
+    justify-content: space-evenly;
+    padding-bottom: 40px;
+}
+
+.foot-panel2 a {
+    text-decoration: none;
+    color: #dddddd;
+}
+
+ul {
+    margin-top: 20px;
+}
+
+ul a {
+    display: block;
+    font-size: 1rem;
+    margin-top: 8px;
+}
+
+.foot-panel3 {
+    background-color: #222f3d;
+    border-top: 0.5px solid white;
+    height: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.foot-panel4 {
+    background-color: #0F1111;
+    color: #dddddd;
+    text-align: center;
+    padding: 25px;
+}
+
+.pages a {
+    text-decoration: none;
+    color: #dddddd;
+    margin: 0 5px;
+}
+
+.copy {
+    font-size: 0.85rem;
+    margin-top: 5px;
+}
+
+
+
+/*   RESPONSIVE DESIGN MEDIA QUERIES   */
+
+@media (max-width: 900px) {
+
+    .nav-search {
+        width: 450px;
+    }
+
+    .panel-opt {
+        width: 60%;
+        font-size: 0.75rem;
+    }
+
+    .box {
+        width: 45%;
+        height: auto;
+    }
+
+    .box-img {
+        height: 250px;
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    /* NAVBAR */
+    .navbar {
+        height: auto;
+        flex-wrap: wrap;
+        padding: 10px 0;
+    }
+
+    .nav-search {
+        order: 3;
+        width: 100%;
+        margin-top: 10px;
+    }
+
+    .nav-logo,
+    .nav-address,
+    .nav-signin,
+    .nav-return,
+    .nav-cart {
+        margin: 5px 0;
+    }
+
+    /* PANEL */
+    .panel {
+        flex-wrap: wrap;
+        height: auto;
+        text-align: center;
+        padding: 10px 0;
+    }
+
+    .panel-opt p {
+        margin-left: 10px;
+    }
+
+    .panel-opt {
+        width: 100%;
+        text-align: center;
+        margin-top: 5px;
+    }
+
+    /* HERO */
+    .hero-section {
+        height: 200px;
+    }
+
+    .hero-msg {
+        width: 95%;
+        font-size: 0.75rem;
+    }
+
+    /* SHOP BOXES */
+    .shop-section {
+        padding: 10px;
+    }
+
+    .box {
+        width: 100%;
+        height: auto;
+        margin-top: 1rem;
+    }
+
+    .box-img {
+        height: 200px;
+    }
+
+    /* FOOTER */
+    .foot-panel2 {
+        flex-direction: column;
+        text-align: center;
+        padding-bottom: 20px;
+        gap: 20px;
+        height: auto;
+    }
+
+    .foot-panel4 {
+        padding: 20px;
+    }
+}
+
+
+@media (max-width: 400px) {
+
+    .search-select {
+        width: 40px;
+    }
+
+    .search-icon {
+        width: 40px;
+    }
+
+    .box-img {
+        height: 160px;
+    }
+
+    .hero-section {
+        height: 160px;
+    }
+}
